@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,50:5B2A86,100:742774&height=230&section=header&text=Ajay%20Shakya&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Data%20Engineer%20%C2%B7%20Data%20%26%20AI%20Platforms&descSize=20&descAlignY=58" alt="Header" width="100%"/>
+<img src="assets/header.svg" alt="Header" width="100%"/>
 
 <a href="https://github.com/imajayshakya">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=0078D4&center=true&vCenter=true&width=720&height=60&lines=Senior+Data+Engineer+%40+TD+Bank+GCC;Azure+%7C+Databricks+%7C+PySpark+%7C+Fabric;Building+Agentic+AI+Data+Platforms;Turning+Raw+Data+Into+Reliable+Systems;Processing+10M%2B+records%2Fday+%E2%9A%A1" alt="Typing SVG" />
@@ -145,7 +145,7 @@ class AjayShakya:
 
 | | Certification | Code |
 |:---:|---|:---:|
-| 🧱 | **Databricks Certified Data Engineer Professional** | `Databricks` |
+| 🧱 | **Databricks Certified Data Engineer Professional** | [`Databricks`](https://credentials.databricks.com/2ac452ec-3eaa-4286-9101-f0f75b4686f4#acc.DTZA15UN) |
 | 🟣 | **Microsoft Certified: Fabric Data Engineer Associate** | [`DP-700`](https://learn.microsoft.com/api/credentials/share/en-us/AjayKumar-5081/59E7891899174AA0?sharingId=CA5563F72F981F8B) |
 | 🔶 | **Microsoft Certified: Azure Databricks Data Engineer Associate** | [`DP-750`](https://learn.microsoft.com/api/credentials/share/en-us/AjayKumar-5081/8267C6E18274C458?sharingId=CA5563F72F981F8B) |
 | 🤖 | **Microsoft Certified: Azure AI Apps and Agents Developer Associate** | [`AI-103`](https://learn.microsoft.com/en-us/users/ajaykumar-5081/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab) |
@@ -276,7 +276,7 @@ flowchart LR
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=imajayshakya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=imajayshakya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imajayshakya&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=imajayshakya&theme=tokyonight&hide_border=true" alt="Streak"/>
@@ -321,6 +321,6 @@ flowchart LR
 
 **⚡ Build Data. Engineer Intelligence. Automate at Scale.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,50:5B2A86,100:742774&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="assets/footer.svg" width="100%" alt="Footer"/>
 
 </div>
