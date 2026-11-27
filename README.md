@@ -75,7 +75,7 @@ class AjayShakya:
 
 | 🚀 **10M+** | 📦 **1 TB+** | 📄 **500 MB+** | ⚡ **3×** |
 |:---:|:---:|:---:|:---:|
-| records processed daily from SAP & SQL Server | datasets moved from Pandas to PySpark | PowerPoint files translated past the 40 MB Azure limit | faster queries through incremental loading |
+| records processed daily from SAP & SQL Server | data moved using data Pipelines | PowerPoint files translated past the 40 MB Azure limit | faster queries through incremental loading |
 
 </div>
 
@@ -281,9 +281,6 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=imajayshakya&theme=tokyonight&hide_border=true" alt="Streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=imajayshakya&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Activity graph" width="100%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=imajayshakya&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies"/>
 
 </div>
 
