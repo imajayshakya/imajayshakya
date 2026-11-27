@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="assets/header.svg" alt="Header" width="100%"/>
+<img src="assests/header.svg" alt="Header" width="100%"/>
 
 <a href="https://github.com/imajayshakya">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=0078D4&center=true&vCenter=true&width=720&height=60&lines=Senior+Data+Engineer+%40+TD+Bank+GCC;Azure+%7C+Databricks+%7C+PySpark+%7C+Fabric;Building+Agentic+AI+Data+Platforms;Turning+Raw+Data+Into+Reliable+Systems;Processing+10M%2B+records%2Fday+%E2%9A%A1" alt="Typing SVG" />
@@ -321,6 +321,6 @@ flowchart LR
 
 **⚡ Build Data. Engineer Intelligence. Automate at Scale.**
 
-<img src="assets/footer.svg" width="100%" alt="Footer"/>
+<img src="assests/footer.svg" width="100%" alt="Footer"/>
 
 </div>
